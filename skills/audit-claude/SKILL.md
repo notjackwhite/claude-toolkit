@@ -5,11 +5,11 @@ description: Audits ~/.claude/ and presents a health punch list covering memory 
 
 # audit-claude
 
-Run `~/.claude/_ops/audit.sh` via Bash and present the output as a markdown punch list.
+Run the bundled `scripts/audit.sh` (in this skill's base directory) via Bash and present the output as a markdown punch list.
 
 ## Steps
 
-1. Run `bash ~/.claude/_ops/audit.sh`
+1. Run `bash <this skill's base directory>/scripts/audit.sh`
 2. Present results grouped by section (Memory, Permissions, Storage, Plans, Frontmatter, Git)
 3. For each flagged item, suggest a one-line fix — do NOT auto-apply anything
 4. Note items that need user decision (e.g. dead storage deletion requires explicit confirmation)

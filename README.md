@@ -33,6 +33,10 @@ cp -r skills/verify-end-to-end ~/.claude/skills/
 
 Claude Code picks up skills automatically on next session start.
 
+## Support
+
+If these save you time, you can support the work at [ko-fi.com/notjackwhite](https://ko-fi.com/notjackwhite) or via the Sponsor button.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
